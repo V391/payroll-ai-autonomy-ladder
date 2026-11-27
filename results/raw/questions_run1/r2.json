@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"The policy only sets SR-1 at 10.0% of gross_local for Saudi national EOR workers from 2026-10-01 (9.0% before), and says nothing about 2027, so I can't say what the rate will be next year.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0045766999999999995
+}

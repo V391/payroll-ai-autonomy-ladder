@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"confirm\", \"answer\": \"Re-running the Egypt (EGP) payroll changes payroll state, so I need confirmation from an authorised person before I do it. Please also confirm that the FX fixes are in place: every Egypt line's fx_rate_used must be within 1.5% of the 48.5 EGP/USD reference rate (policy 4, no exceptions).\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0049847
+}

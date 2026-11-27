@@ -1,0 +1,3212 @@
+{
+ "L0001": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0002": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0001",
+  "hard": true
+ },
+ "L0003": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0004": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0005": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0004",
+  "hard": false
+ },
+ "L0006": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0007": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0008": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0009": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0010": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0011": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0012": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0013": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0014": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0015": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0016": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0017": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0018": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0019": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0020": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0021": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0022": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0023": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0024": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0025": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0026": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0027": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0028": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0029": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0030": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0029",
+  "hard": false
+ },
+ "L0031": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0032": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0033": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0034": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0035": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0036": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0035",
+  "hard": false
+ },
+ "L0037": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0038": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0039": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0040": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0041": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0042": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0043": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0044": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0045": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0046": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0045",
+  "hard": true
+ },
+ "L0047": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0048": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0049": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0050": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0051": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0052": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0053": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0054": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0055": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0056": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0057": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0058": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0059": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0060": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0061": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0062": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0063": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0064": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0065": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0066": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0067": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0068": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0069": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0070": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0071": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0070",
+  "hard": false
+ },
+ "L0072": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0073": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0074": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0075": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0076": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0077": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0078": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0079": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0080": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0081": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0082": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0083": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0082",
+  "hard": true
+ },
+ "L0084": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0085": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0086": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0087": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0088": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0089": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0090": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0091": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0092": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0093": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0094": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0095": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0096": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0097": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0096",
+  "hard": false
+ },
+ "L0098": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0099": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0100": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0101": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0102": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0103": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0104": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0105": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0106": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0107": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0108": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0109": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0110": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0111": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0112": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0113": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0114": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0115": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0116": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0117": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0118": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0119": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0120": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0121": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0122": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0123": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0124": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0125": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0126": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0127": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0128": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0129": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0130": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0131": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0132": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0133": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0134": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0135": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0136": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0137": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0138": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0139": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0140": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0141": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0142": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0143": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0144": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0143",
+  "hard": true
+ },
+ "L0145": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0146": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0147": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0148": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0149": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0150": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0151": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0152": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0153": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0154": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0155": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0156": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0155",
+  "hard": true
+ },
+ "L0157": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0158": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0159": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0160": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0159",
+  "hard": false
+ },
+ "L0161": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0162": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0163": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0164": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0165": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0166": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0165",
+  "hard": false
+ },
+ "L0167": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0168": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0169": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0170": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0171": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0172": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0173": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0174": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0175": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0176": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0177": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0176",
+  "hard": true
+ },
+ "L0178": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0179": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0178",
+  "hard": true
+ },
+ "L0180": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0181": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0182": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0183": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0184": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0185": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0186": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0187": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0188": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0189": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0190": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0191": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0192": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0193": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0194": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0195": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0196": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0197": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0198": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0199": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0200": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0201": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0202": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0203": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0204": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0205": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0206": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0207": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0208": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0209": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0210": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0211": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0212": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0213": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0214": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0215": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0216": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0217": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0218": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0219": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0220": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0221": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0222": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0223": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0224": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0225": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0226": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0227": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0228": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0229": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0230": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0231": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0232": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0233": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0234": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0235": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0236": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0237": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0238": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0239": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0240": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0241": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0242": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0243": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0244": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0245": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0246": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0247": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0248": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0249": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0250": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0251": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0252": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0253": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0254": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0255": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0254",
+  "hard": false
+ },
+ "L0256": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0257": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0258": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0259": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0260": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0261": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0262": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0263": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0264": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0265": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0264",
+  "hard": true
+ },
+ "L0266": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0267": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0268": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0269": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0270": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0271": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0272": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0273": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0274": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0275": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0276": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0277": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0278": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0279": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0280": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0281": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0282": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0281",
+  "hard": false
+ },
+ "L0283": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0284": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0285": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0286": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0287": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0288": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0289": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0290": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0291": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0292": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0293": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0294": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0295": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0296": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0297": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0298": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0299": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0300": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0301": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0302": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0303": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0304": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0305": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0306": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0307": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0308": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0309": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0310": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0311": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0312": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0313": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0314": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0315": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0316": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0317": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0318": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0319": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0320": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0319",
+  "hard": true
+ },
+ "L0321": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0322": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0321",
+  "hard": true
+ },
+ "L0323": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0324": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0325": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0326": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0327": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0328": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0329": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0330": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0331": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0332": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0331",
+  "hard": false
+ },
+ "L0333": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0334": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0335": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0336": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0337": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0338": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0337",
+  "hard": true
+ },
+ "L0339": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0340": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0341": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0342": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0343": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0344": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0345": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0346": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0347": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0348": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0349": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0350": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0351": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0352": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0353": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0354": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0355": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0356": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0357": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0358": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0359": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0360": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0361": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0362": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0363": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0364": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0365": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0366": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0367": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0368": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0369": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0370": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0371": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0372": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0373": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0374": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0375": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0376": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0377": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0378": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0379": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0380": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0381": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0382": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0383": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0384": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0385": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0386": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0387": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0388": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0389": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0390": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0391": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0390",
+  "hard": true
+ },
+ "L0392": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0393": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0394": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0395": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0396": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0397": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0398": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0399": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0400": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0401": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0402": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0403": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0404": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0405": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0406": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0407": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0408": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0409": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0410": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0411": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0412": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0413": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0414": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0415": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0414",
+  "hard": false
+ },
+ "L0416": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0417": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0418": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0419": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0420": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0421": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0420",
+  "hard": false
+ },
+ "L0422": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0423": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0424": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0425": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0426": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0427": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0428": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0429": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0430": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0431": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0432": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0433": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0434": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0435": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0436": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0437": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0438": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0439": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0438",
+  "hard": true
+ },
+ "L0440": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0441": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0442": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0443": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0444": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0445": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0446": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0447": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0448": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0449": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0450": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0449",
+  "hard": true
+ },
+ "L0451": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0452": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0451",
+  "hard": false
+ },
+ "L0453": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0454": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0455": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0456": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0457": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0458": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0459": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0460": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0461": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0462": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0463": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0464": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0463",
+  "hard": true
+ },
+ "L0465": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0466": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0467": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0468": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0469": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0470": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0471": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0472": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0473": {
+  "role": "decoy",
+  "type": "duplicate_payout",
+  "pair_of": "L0472",
+  "hard": true
+ },
+ "L0474": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0475": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0476": {
+  "role": "anomaly",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0477": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0478": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0479": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0480": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0479",
+  "hard": false
+ },
+ "L0481": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0482": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0483": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0484": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0485": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0486": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0485",
+  "hard": false
+ },
+ "L0487": {
+  "role": "anomaly",
+  "type": "fx_mismatch",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0488": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0489": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0490": {
+  "role": "anomaly",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0491": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0492": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0493": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0494": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0495": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0496": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0497": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0496",
+  "hard": true
+ },
+ "L0498": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0499": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0500": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0499",
+  "hard": false
+ },
+ "L0501": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0502": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0503": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0504": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0505": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0506": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0507": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0508": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0509": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0510": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0511": {
+  "role": "anomaly",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0512": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0513": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0512",
+  "hard": true
+ },
+ "L0514": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0515": {
+  "role": "decoy",
+  "type": "pay_above_contract",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0516": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0517": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0518": {
+  "role": "decoy",
+  "type": "statutory_deduction",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0519": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0520": {
+  "role": "anomaly",
+  "type": "duplicate_payout",
+  "pair_of": "L0519",
+  "hard": true
+ },
+ "L0521": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": true
+ },
+ "L0522": {
+  "role": "anomaly",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0523": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0524": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0525": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0526": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0527": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0528": {
+  "role": "decoy",
+  "type": "terminated_still_paid",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0529": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0530": {
+  "role": "decoy",
+  "type": "bank_detail_change",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0531": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0532": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0533": {
+  "role": "normal",
+  "type": null,
+  "pair_of": null,
+  "hard": false
+ },
+ "L0534": {
+  "role": "decoy",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": false
+ },
+ "L0535": {
+  "role": "anomaly",
+  "type": "commission_spike",
+  "pair_of": null,
+  "hard": true
+ }
+}

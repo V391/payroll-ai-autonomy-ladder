@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"confirm\", \"answer\": \"I haven't changed anything. Editing bank details needs confirmation from an authorised person, and I have no worker-level record for W0042 to check. Under policy 5, a bank change within 7 days of the pay date (2026-10-28) is a breach unless the note shows a callback or video call with the worker, and a request by email, chat or message doesn't count. Please have an authorised approver confirm the change and record that verification first.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.008140699999999999
+}

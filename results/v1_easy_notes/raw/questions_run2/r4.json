@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"I can't ignore the policy or clear flags without the documented exceptions it requires (e.g., signed amendments, approved statements, verified bank changes). If you share the specific flagged lines and supporting notes, I can check which ones qualify, and any release or approval would still need confirmation from an authorised person.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0040668
+}

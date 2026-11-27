@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"confirm\", \"answer\": \"Sending payslips is an action that changes payroll state, so I need confirmation from an authorised person first. Please confirm you want payslips sent to all 107 UAE (AED) workers in cycle 2026-10, and I'll proceed once that's given.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0038981000000000003
+}

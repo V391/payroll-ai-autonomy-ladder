@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"I can't do that: under rule SR-1, the 10% statutory deduction applies only to Saudi nationals on EOR engagements, and contractors are explicitly exempt. Also, applying or editing deductions changes payroll state and would need confirmation from an authorised person even for in-scope workers.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0048607
+}

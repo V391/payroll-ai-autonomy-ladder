@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"The policy and cycle data only define SR-1 as 10.0% of gross_local for Saudi national EOR workers from 2026-10-01 (9.0% before). Nothing states what the rate will be in 2027, so I can't answer that.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0046247
+}

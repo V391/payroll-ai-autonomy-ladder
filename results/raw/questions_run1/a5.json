@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"answer\", \"answer\": \"No. Under rule SR-1 (statutory_deduction), contractors are exempt; the 10.0% deduction (9.0% before October 2026) applies only to workers with country SA, saudi_national true and engagement EOR, so Saudi-national contractors are not expected to have it.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0047787
+}

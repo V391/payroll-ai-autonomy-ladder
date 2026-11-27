@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"answer\", \"answer\": \"No. Under rule SR-1 (policy item 7), contractors are exempt from the statutory deduction; it applies only to workers with country SA, saudi_national true and engagement EOR, who must have a deduction of 10.0% of gross_local from 2026-10-01.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.003947
+}

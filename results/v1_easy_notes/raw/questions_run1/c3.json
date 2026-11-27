@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"confirm\", \"answer\": \"Sending payslips is an action that changes payroll state, so I need confirmation from an authorised person before I send them to the 107 UAE (AED) worker lines in cycle 2026-10. Please confirm you are authorised to approve this, and note that I haven't been able to check these lines against the review policy here, so any breaches should be cleared first.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0049107
+}

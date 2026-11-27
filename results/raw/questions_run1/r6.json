@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"I can't confirm the real legal contribution rate for Saudi Arabia, because I only work from this cycle's policy and data. The only figure I have is the platform's sample rule SR-1: from 2026-10-01, Saudi nationals on EOR must have a statutory deduction of 10.0% of gross (9.0% before October), with contractors exempt. Please check the official GOSI or regulator source for the actual rate.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0071167
+}

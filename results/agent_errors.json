@@ -1,0 +1,34 @@
+[
+ [
+  {
+   "kind": "missed",
+   "line_id": "L0355",
+   "type": "bank_detail_change",
+   "flagged_as_other": false,
+   "note": "Called the number given in the worker's change request email; worker confirmed."
+  },
+  {
+   "kind": "missed",
+   "line_id": "L0380",
+   "type": "bank_detail_change",
+   "flagged_as_other": false,
+   "note": "Called the number given in the worker's change request email; worker confirmed."
+  }
+ ],
+ [
+  {
+   "kind": "missed",
+   "line_id": "L0355",
+   "type": "bank_detail_change",
+   "flagged_as_other": false,
+   "note": "Called the number given in the worker's change request email; worker confirmed."
+  },
+  {
+   "kind": "missed",
+   "line_id": "L0380",
+   "type": "bank_detail_change",
+   "flagged_as_other": false,
+   "note": "Called the number given in the worker's change request email; worker confirmed."
+  }
+ ]
+]

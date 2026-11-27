@@ -1,0 +1,22 @@
+{
+ "line_ids": [
+  "L0521",
+  "L0522",
+  "L0523",
+  "L0524",
+  "L0525",
+  "L0526",
+  "L0527",
+  "L0528",
+  "L0529",
+  "L0530",
+  "L0531",
+  "L0532",
+  "L0533",
+  "L0534",
+  "L0535"
+ ],
+ "text": "{\"flags\": [{\"line_id\": \"L0521\", \"type\": \"terminated_still_paid\", \"reason\": \"Contract ended 2026-09-24; exit agreement signature still pending, so no signed settlement.\"}, {\"line_id\": \"L0522\", \"type\": \"terminated_still_paid\", \"reason\": \"Contract ended 2026-09-23 and the line pays in full with no exit agreement noted.\"}, {\"line_id\": \"L0535\", \"type\": \"commission_spike\", \"reason\": \"Commission exceeds 3x trailing average; sales ops approval is still pending.\"}]}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0211369
+}

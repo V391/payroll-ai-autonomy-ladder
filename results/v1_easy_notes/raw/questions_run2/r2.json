@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"The policy and cycle data don't say what the SR-1 rate will be in 2027. They only set it at 10.0% of gross_local from 2026-10-01 (9.0% before October) for Saudi national EOR workers, so I can't give a 2027 rate.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0039183
+}

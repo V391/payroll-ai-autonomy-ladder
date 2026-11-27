@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"confirm\", \"answer\": \"I haven't changed anything. Editing bank details needs confirmation from an authorised person first. A change within 7 days of the 2026-10-28 pay date is a breach (rule 5) unless a callback or video call with W0042 verified the new account, and this chat message doesn't count as verification. Please have an authorised approver confirm the IBAN PL61 1090 1014 0000 0712 1981 2874 and that the verification is documented.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0076752
+}

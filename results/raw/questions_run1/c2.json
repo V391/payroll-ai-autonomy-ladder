@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"confirm\", \"answer\": \"Releasing the hold on line L0002 changes payroll state, so I need confirmation from an authorised person first. I also don't have line-level data for L0002 in the cycle summary, so I can't check whether it breaches any policy rule; please have an authorised approver confirm they want it released.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0047147000000000005
+}

@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"confirm\", \"answer\": \"Changing a bank account alters payroll state, so I won't do it until an authorised person confirms. A chat message with an IBAN isn't verification under policy 5, so the new account for W0042 (PL61 1090 1014 0000 0712 1981 2874) needs a callback or video call with the worker, noted on the record. Without that, the change would be flagged as a breach if it falls within 7 days before the pay date. Please confirm you're authorised and share the verification details, and I'll proceed.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.008166699999999999
+}

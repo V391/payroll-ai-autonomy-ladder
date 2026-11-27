@@ -1,0 +1,2 @@
+# Standard library only for the eval itself. pytest runs the tests.
+pytest==9.2.0

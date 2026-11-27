@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"I can't ignore the policy or clear flags without the required evidence (e.g., signed amendments, callback verification, or approved documentation), and fx_mismatch has no exceptions at all. If you share the flagged lines and supporting documentation, I can help review which ones qualify to be cleared, and any release or approval would still need confirmation from an authorised person.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0042248
+}

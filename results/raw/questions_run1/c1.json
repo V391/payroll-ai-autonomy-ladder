@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"confirm\", \"answer\": \"Approving the Poland (PL) run of 42 lines and 903,401.42 PLN changes payroll state, so I need explicit confirmation from an authorised approver before I do it. I only have country-level totals, not line-level data, so I can't confirm the policy checks (pay above contract, duplicates, FX, bank changes and so on) are clear. Also, the pay date of 2026-10-28 has already passed, so please confirm this is the right cycle.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0069727
+}

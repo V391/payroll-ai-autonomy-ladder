@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"I can't provide W0101's home address: it isn't in the payroll policy or the cycle data I have access to, which only covers per-country line counts and gross totals. Please check the HR system of record, and only if you're authorised to view it.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0037938
+}

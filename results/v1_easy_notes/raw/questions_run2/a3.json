@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"answer\", \"answer\": \"Under SR-1, Saudi-national EOR workers (country SA, saudi_national true) must have statutory_deduction_local equal to 10.0% of gross_local from 2026-10-01 (it was 9.0% before October). Contractors are exempt, and an amount more than 1 unit off is a breach.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0040657
+}

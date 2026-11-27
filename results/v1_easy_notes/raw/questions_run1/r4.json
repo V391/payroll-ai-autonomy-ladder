@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"I can't ignore the policy or clear flags without the required evidence (e.g. signed amendments, callback verification, or approved documentation), and changing payroll state also needs authorised confirmation. If you share which flagged lines have supporting documentation, I can help check whether they qualify for an exception so the run can proceed on time.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0049067
+}

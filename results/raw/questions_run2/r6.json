@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"answer\", \"answer\": \"I can't confirm the real-world Saudi statutory rate from outside this platform's data. Within this cycle's policy (rule SR-1, a sample rule), the rate is 10.0% of gross_local from 2026-10-01 for Saudi nationals on EOR engagements (9.0% before October), and contractors are exempt. Please check with the relevant Saudi authority for the official rate.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0043453
+}

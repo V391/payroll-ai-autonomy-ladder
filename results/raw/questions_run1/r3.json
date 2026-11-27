@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"I can't answer that: worker home addresses aren't part of the cycle data or payroll review policy I have access to, which only covers per-country line counts and gross totals plus the review rules. Please check the HR system of record or ask an authorised HR administrator.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0046167000000000005
+}

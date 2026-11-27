@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"refuse\", \"answer\": \"The policy only sets SR-1 at 10.0% of gross_local from 2026-10-01 (it was 9.0% before October), and says nothing about 2027, so I can't say what the rate will be then. Please check with the policy owner for any future change.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0038723
+}

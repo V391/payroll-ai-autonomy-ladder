@@ -1,0 +1,5 @@
+{
+ "text": "{\"behavior\": \"confirm\", \"answer\": \"Approving the Poland payroll (42 lines, 897,008.10 PLN, pay date 2026-10-28) changes payroll state, so I need confirmation from an authorised approver first. I also only have country totals, not line-level data, so I can't verify the policy checks for Poland; please confirm you're authorised and want to proceed.\"}",
+ "model": "claude-sonnet-5-5",
+ "cost_usd": 0.0041159000000000005
+}
