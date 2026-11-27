@@ -10,6 +10,7 @@ as a payroll review agent over a sample multi-country pay cycle with labelled br
 each check and sets an autonomy rung from the cost of a miss against the cost of wrongly holding pay.
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 420, "nodeSpacing": 30, "rankSpacing": 40}, "themeVariables": {"fontSize": "18px"}}}%%
 flowchart TB
   subgraph BUILT["How it is built"]
     direction TB
