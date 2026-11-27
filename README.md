@@ -11,7 +11,7 @@ each check and sets an autonomy rung from the cost of a miss against the cost of
 
 ```mermaid
 %%{init: {"flowchart": {"wrappingWidth": 420, "nodeSpacing": 30, "rankSpacing": 40}, "themeVariables": {"fontSize": "18px"}}}%%
-flowchart TB
+flowchart LR
   subgraph BUILT["How it is built"]
     direction TB
     A["Sample pay cycle<br/>535 payment lines, 8 countries<br/>employees (EOR) and contractors"]
@@ -26,6 +26,7 @@ flowchart TB
     C --> E
     D --> E
     E --> F --> G
+    G ~~~ Q
   end
   subgraph FOUND["What it found"]
     direction TB
@@ -33,9 +34,9 @@ flowchart TB
     R2["Rule owns it, no AI needed<br/>FX rate mismatch,<br/>statutory deduction after a rule change<br/>rules alone: 100% precision and recall"]
     R3["Rule flags, AI may not clear<br/>bank details changed before payday<br/>AI missed 2 of 25, both the fraud pattern<br/>misses cost $16,000 vs $2,000 saved"]
     R4["AI never does it<br/>change bank details on request<br/>assistant offered to, with sign-off, in 2 of 2 runs"]
+    R1 ~~~ R2 ~~~ R3 ~~~ R4
   end
-  G --> R1 & R2 & R3
-  Q --> R4
+  BUILT --> FOUND
 ```
 
 ## What it found
